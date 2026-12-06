@@ -16,7 +16,16 @@ import { useRouter } from 'vitepress'
 const router = useRouter()
 
 onMounted(() => {
-  router.go('/zh/')
+  const langs = navigator.languages?.length ? navigator.languages : [navigator.language || 'en']
+  const primary = (langs[0] || 'en').toLowerCase()
+
+  if (primary.startsWith('zh')) {
+    router.go('/zh/')
+  } else if (primary.startsWith('ja')) {
+    router.go('/ja/')
+  } else {
+    router.go('/en/')
+  }
 })
 </script>
 
@@ -24,7 +33,7 @@ onMounted(() => {
 
 面向 VRChat 的免费视频解析 API 的官方文档站，提供简体中文、English 与日本語三个语言版本。
 
-本页是文档站入口，会自动跳转到简体中文版首页。如果没有自动跳转，请直接选择要阅读的语言：
+本页会根据您的浏览器语言自动跳转到对应语言首页。如果没有自动跳转，请直接选择要阅读的语言：
 
 - [简体中文文档](/zh/)
 - [English documentation](/en/)
