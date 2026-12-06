@@ -57,6 +57,10 @@ VRChat地图限制URLlist最大只有100个，请按需选添。
 - `music-api-ally.kipfel.cloud`
 - `music-api-tx.kipfel.cloud`
 
+## YouTube 代理 CDN
+
+- `yt.kipfel.ink`
+
 ## 完整域名列表
 
 以下是所有需要添加到白名单中的域名汇总：
@@ -83,6 +87,7 @@ music-api-qedge.kipfel.cloud
 music-api.kipfel.cloud
 music-api-ally.kipfel.cloud
 music-api-tx.kipfel.cloud
+yt.kipfel.ink
 ```
 
 ## 如何添加到 VRChat 地图
@@ -98,7 +103,7 @@ music-api-tx.kipfel.cloud
 
 ## 相关页面
 
-- [视频解析接口文档](/zh/video-parser/api) —— 端点地址、请求参数与返回字段
+- [视频解析接口概览](/zh/video-parser/overview) —— 端点地址、版本选型与错误码
 - [视频解析使用教程](/zh/video-parser/guide) —— 各接口的调用方式
 - [视频解析常见问题](/zh/video-parser/faq) —— 地图白名单与播放问题排查
 - [域名分配](/zh/video-parser/domains) —— 各子域名的用途说明

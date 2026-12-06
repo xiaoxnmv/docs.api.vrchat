@@ -57,6 +57,10 @@ VRChat プレイヤーでは、インターフェースとして `api.kipfel.lin
 - `music-api-ally.kipfel.cloud`
 - `music-api-tx.kipfel.cloud`
 
+## YouTube プロキシ CDN
+
+- `yt.kipfel.ink`
+
 ## 完全なドメインリスト
 
 以下は、ホワイトリストに追加する必要があるすべてのドメインの概要です。
@@ -83,6 +87,7 @@ music-api-qedge.kipfel.cloud
 music-api.kipfel.cloud
 music-api-ally.kipfel.cloud
 music-api-tx.kipfel.cloud
+yt.kipfel.ink
 ```
 
 ## VRChat マップへの追加方法
@@ -99,7 +104,7 @@ music-api-tx.kipfel.cloud
 
 ## 関連ページ
 
-- [ビデオ解析 API リファレンス](/ja/video-parser/api) —— エンドポイント、パラメータ、レスポンス項目
+- [ビデオ解析 API 概要](/ja/video-parser/overview) —— ベース URL・使い分け早見表・エラーコード
 - [使用方法](/ja/video-parser/guide) —— 各エンドポイントの呼び出し方
 - [よくある質問](/ja/video-parser/faq) —— マップのホワイトリストと再生トラブル
 - [ドメイン割り当て](/ja/video-parser/domains) —— 各サブドメインの用途

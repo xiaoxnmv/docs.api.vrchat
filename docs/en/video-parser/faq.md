@@ -95,7 +95,7 @@ No. This website was not created by the Kipfel community, but by an individual a
 | `502` | `SLOT_MEDIA_ERROR` | Record media URL parsing failed |
 
 ::: tip Checking JSON
-v1 JSON parsing failures usually return HTTP 200 with `code: -1`. The Unity branch of v3 / v4 may return `success: true` with empty arrays on parsing failure. Parameter validation still returns HTTP errors. See the [API reference](/en/video-parser/api) for the exact structures.
+v1 JSON parsing failures usually return HTTP 200 with `code: -1`. The Unity branch of v3 / v4 may return `success: true` with empty arrays on parsing failure. Parameter validation still returns HTTP errors. See the [API Overview](/en/video-parser/overview) for the exact structures.
 :::
 
 ## Contact Information
@@ -108,6 +108,6 @@ v1 JSON parsing failures usually return HTTP 200 with `code: -1`. The Unity bran
 
 ## Related Pages
 
-- [Video Parser API Reference](/en/video-parser/api) — endpoints, request parameters and response fields
+- [Video Parser API Overview](/en/video-parser/overview) — base URLs, endpoint guide and error codes
 - [Usage Guide](/en/video-parser/guide) — how to call each endpoint and the supported link formats
 - [CDN Domain List](/en/video-parser/cdn) — the complete domain list for your map whitelist

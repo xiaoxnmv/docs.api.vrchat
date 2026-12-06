@@ -95,7 +95,7 @@ VRChat地图限制URLlist最大只有100个，请按需选添。
 | `502` | `SLOT_MEDIA_ERROR` | 记录的播放直链解析失败 |
 
 ::: tip JSON 判断
-v1 JSON 的解析失败通常为 HTTP 200、`code: -1`；v3 / v4 Unity 分支解析失败可能仍为 `success: true` 的空数组。参数校验错误仍正常返回 HTTP 错误。详细结构见 [接口文档](/zh/video-parser/api)。
+v1 JSON 的解析失败通常为 HTTP 200、`code: -1`；v3 / v4 Unity 分支解析失败可能仍为 `success: true` 的空数组。参数校验错误仍正常返回 HTTP 错误。详细结构见 [接口概览与规范](/zh/video-parser/overview)。
 :::
 
 ## 联系方式
@@ -108,6 +108,6 @@ v1 JSON 的解析失败通常为 HTTP 200、`code: -1`；v3 / v4 Unity 分支解
 
 ## 相关页面
 
-- [视频解析接口文档](/zh/video-parser/api) —— 端点地址、请求参数与返回字段
+- [视频解析接口概览](/zh/video-parser/overview) —— 端点地址、版本选型与错误码
 - [视频解析使用教程](/zh/video-parser/guide) —— 各接口的调用方式与支持的链接格式
 - [CDN 域名列表](/zh/video-parser/cdn) —— 添加到地图白名单所需的完整域名清单

@@ -57,6 +57,10 @@ It is recommended to use the `api.kipfel.link` domain as the interface for VRCha
 - `music-api-ally.kipfel.cloud`
 - `music-api-tx.kipfel.cloud`
 
+## YouTube Proxy CDN
+
+- `yt.kipfel.ink`
+
 ## Full Domain List
 
 Below is a summary of all domains that need to be added to the whitelist:
@@ -83,6 +87,7 @@ music-api-qedge.kipfel.cloud
 music-api.kipfel.cloud
 music-api-ally.kipfel.cloud
 music-api-tx.kipfel.cloud
+yt.kipfel.ink
 ```
 
 ## How to add to VRChat map
@@ -99,7 +104,7 @@ If you wish to add parsing support for this site, please send an email to [admin
 
 ## Related Pages
 
-- [Video Parser API Reference](/en/video-parser/api) — endpoints, parameters and response fields
+- [Video Parser API Overview](/en/video-parser/overview) — base URLs, endpoint guide and error codes
 - [Usage Guide](/en/video-parser/guide) — how to call each endpoint
 - [FAQ](/en/video-parser/faq) — map whitelist and playback troubleshooting
 - [Domain Allocation](/en/video-parser/domains) — what each subdomain is used for

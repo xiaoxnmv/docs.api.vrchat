@@ -81,9 +81,9 @@ curl -G "https://api.kipfel.link/v1/music" --data-urlencode "json=1" --data-urle
 curl -G -A "Unity demo" "https://api.kipfel.link/v4/vrc" --data-urlencode "media=1" --data-urlencode "url=https://music.163.com/song?id=347230"
 ```
 
-v1 JSON uses `code` / `data.content.play_url`. For v3 / v4, read danmaku from `comments`, lyrics from `data.lyrics` (timestamps in seconds), and covers according to `cover_mode` / `cover_encoding`. See the [API reference](/en/video-parser/api) for complete fields.
+v1 JSON uses `code` / `data.content.play_url`. For v3 / v4, read danmaku from `comments`, lyrics from `data.lyrics` (timestamps in seconds), and covers according to `cover_mode` / `cover_encoding`. See the [API Overview](/en/video-parser/overview) for complete fields.
 
-For BC1 covers in VRChat, pass `world` with the lyrics request and bake the matching HTTPS slot URLs into the world. For audio alone, use `/v1/music`. See [BC1 GPU covers](/en/video-parser/api#bc1-cover).
+For BC1 covers in VRChat, pass `world` with the lyrics request and bake the matching HTTPS slot URLs into the world. For audio alone, use `/v1/music`. See [BC1 GPU covers](/en/video-parser/v3#bc1-cover).
 
 ## World Slots and Video Parts
 
@@ -95,6 +95,6 @@ For other questions, please refer to the [FAQ](/en/video-parser/faq) page.
 
 ## Related Pages
 
-- [Video Parser API Reference](/en/video-parser/api) — endpoints, parameters and response fields
+- [Video Parser API Overview](/en/video-parser/overview) — base URLs, endpoint guide and error codes
 - [FAQ](/en/video-parser/faq) — troubleshooting playback and parsing failures
 - [CDN Domain List](/en/video-parser/cdn) — domains to add to your VRChat map whitelist

@@ -48,7 +48,11 @@ export default defineConfig({
           {
             text: 'Video Parser API',
             items: [
-              { text: 'API Docs', link: '/en/video-parser/api' },
+              { text: 'API Overview', link: '/en/video-parser/overview' },
+              { text: 'v1 Core Endpoints', link: '/en/video-parser/v1' },
+              { text: 'v3 Danmaku & Lyrics', link: '/en/video-parser/v3' },
+              { text: 'v4 Unified Endpoint', link: '/en/video-parser/v4' },
+              { text: 'Playlists, Slots & Search', link: '/en/video-parser/advanced' },
               { text: 'Video Parser Guide', link: '/en/video-parser/guide' },
               { text: 'Video Parser FAQ', link: '/en/video-parser/faq' },
               { text: 'CDN List', link: '/en/video-parser/cdn' }
@@ -77,7 +81,11 @@ export default defineConfig({
             text: 'API Docs',
             items: [
               { text: 'Video Parser API', items: [
-                { text: 'API Docs', link: '/en/video-parser/api' },
+                { text: 'API Overview', link: '/en/video-parser/overview' },
+                { text: 'v1 Core Endpoints', link: '/en/video-parser/v1' },
+                { text: 'v3 Danmaku & Lyrics', link: '/en/video-parser/v3' },
+                { text: 'v4 Unified Endpoint', link: '/en/video-parser/v4' },
+                { text: 'Playlists, Slots & Search', link: '/en/video-parser/advanced' },
                 { text: 'Video Parser Guide', link: '/en/video-parser/guide' },
                 { text: 'Video Parser FAQ', link: '/en/video-parser/faq' },
                 { text: 'CDN List', link: '/en/video-parser/cdn' }
@@ -117,7 +125,11 @@ export default defineConfig({
           {
             text: 'ビデオ解析 API',
             items: [
-              { text: 'API ドキュメント', link: '/ja/video-parser/api' },
+              { text: 'API 概要', link: '/ja/video-parser/overview' },
+              { text: 'v1 コア API', link: '/ja/video-parser/v1' },
+              { text: 'v3 弾幕・歌詞・カバー', link: '/ja/video-parser/v3' },
+              { text: 'v4 統合エンドポイント', link: '/ja/video-parser/v4' },
+              { text: 'プレイリスト・スロット・検索', link: '/ja/video-parser/advanced' },
               { text: 'ビデオ解析チュートリアル', link: '/ja/video-parser/guide' },
               { text: 'ビデオ解析 FAQ', link: '/ja/video-parser/faq' },
               { text: 'CDN リスト', link: '/ja/video-parser/cdn' }
@@ -146,7 +158,11 @@ export default defineConfig({
             text: 'API ドキュメント',
             items: [
               { text: 'ビデオ解析 API', items: [
-                { text: 'API ドキュメント', link: '/ja/video-parser/api' },
+                { text: 'API 概要', link: '/ja/video-parser/overview' },
+                { text: 'v1 コア API', link: '/ja/video-parser/v1' },
+                { text: 'v3 弾幕・歌詞・カバー', link: '/ja/video-parser/v3' },
+                { text: 'v4 統合エンドポイント', link: '/ja/video-parser/v4' },
+                { text: 'プレイリスト・スロット・検索', link: '/ja/video-parser/advanced' },
                 { text: 'ビデオ解析チュートリアル', link: '/ja/video-parser/guide' },
                 { text: 'ビデオ解析 FAQ', link: '/ja/video-parser/faq' },
                 { text: 'CDN リスト', link: '/ja/video-parser/cdn' }
@@ -200,7 +216,11 @@ export default defineConfig({
       {
         text: '视频解析接口',
         items: [
-          { text: '接口文档', link: '/zh/video-parser/api' },
+          { text: '接口概览', link: '/zh/video-parser/overview' },
+          { text: 'v1 核心接口', link: '/zh/video-parser/v1' },
+          { text: 'v3 弹幕与歌词', link: '/zh/video-parser/v3' },
+          { text: 'v4 统一入口', link: '/zh/video-parser/v4' },
+          { text: '专题：歌单 / 槽位 / 搜索', link: '/zh/video-parser/advanced' },
           { text: '视频解析使用教程', link: '/zh/video-parser/guide' },
           { text: '视频解析常见问题', link: '/zh/video-parser/faq' },
           { text: 'CDN 列表', link: '/zh/video-parser/cdn' }
@@ -229,7 +249,11 @@ export default defineConfig({
         text: '接口文档',
         items: [
           { text: '视频解析接口', items: [
-            { text: '接口文档', link: '/zh/video-parser/api' },
+            { text: '接口概览', link: '/zh/video-parser/overview' },
+            { text: 'v1 核心接口', link: '/zh/video-parser/v1' },
+            { text: 'v3 弹幕与歌词', link: '/zh/video-parser/v3' },
+            { text: 'v4 统一入口', link: '/zh/video-parser/v4' },
+            { text: '专题：歌单 / 槽位 / 搜索', link: '/zh/video-parser/advanced' },
             { text: '视频解析使用教程', link: '/zh/video-parser/guide' },
             { text: '视频解析常见问题', link: '/zh/video-parser/faq' },
             { text: 'CDN 列表', link: '/zh/video-parser/cdn' }

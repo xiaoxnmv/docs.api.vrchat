@@ -6,25 +6,29 @@ titleTemplate: false
 description: "Official kipfel.link API docs for VRChat: the free video parsing API (v1 / v3 / v4), plus danmaku, lyrics and cover art endpoints."
 
 hero:
-  name: kipfel.link API Documentation
-  text: Video parsing and related API references
-  tagline: Free, maybe fast API endpoints and documentation entry
+  name: kipfel.link API Docs
+  text: VRChat Media Parser API
+  tagline: Free video, music, danmaku, lyrics, and world jukebox endpoints for VRChat
   actions:
     - theme: brand
+      text: Video Parser API
+      link: /en/video-parser/overview
+    - theme: alt
       text: Landing Page
       link: https://www.kipfel.wiki/
-    - theme: alt
-      text: Video Parser API
-      link: /en/video-parser/api
 
 features:
-  - title: Video Parser API
-    details: Provides video and audio parser API docs, usage instructions, and base response formats
-    link: /en/video-parser/api
+  - title: API Documentation
+    details: Explore v1 / v3 / v4 endpoints, BC1 GPU covers, slot relay, and interactive URL builders
+    link: /en/video-parser/overview
   - title: Landing Page
-    details: Jump directly to kipfel.wiki to browse the landing page and related entries
+    details: Visit kipfel.wiki for service entry points and status links
     link: https://www.kipfel.wiki/
 ---
+
+## Open-Source Reference Player
+
+<GithubShowcase />
 
 ## Special Statement
 

@@ -95,7 +95,7 @@ VRChat マップの URL リストは最大 100 個しかありません。必要
 | `502` | `SLOT_MEDIA_ERROR` | 記録の再生直リンク解析失敗 |
 
 ::: tip JSON の判定
-v1 JSON の解析失敗は通常 HTTP 200、`code: -1`。v3 / v4 の Unity 分岐では失敗時も `success: true` と空配列を返す場合があります。パラメータ検証エラーは通常どおり HTTP エラーです。詳細は [API ドキュメント](/ja/video-parser/api) を参照してください。
+v1 JSON の解析失敗は通常 HTTP 200、`code: -1`。v3 / v4 の Unity 分岐では失敗時も `success: true` と空配列を返す場合があります。パラメータ検証エラーは通常どおり HTTP エラーです。詳細は [API 概要](/ja/video-parser/overview) を参照してください。
 :::
 
 ## 連絡先
@@ -108,6 +108,6 @@ v1 JSON の解析失敗は通常 HTTP 200、`code: -1`。v3 / v4 の Unity 分�
 
 ## 関連ページ
 
-- [ビデオ解析 API リファレンス](/ja/video-parser/api) —— エンドポイント、パラメータ、レスポンス項目
+- [ビデオ解析 API 概要](/ja/video-parser/overview) —— ベース URL・使い分け早見表・エラーコード
 - [使用方法](/ja/video-parser/guide) —— 各エンドポイントの呼び出し方と対応するリンク形式
 - [CDN ドメインリスト](/ja/video-parser/cdn) —— マップのホワイトリストに必要なドメイン一覧

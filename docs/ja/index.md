@@ -7,24 +7,28 @@ description: "VRChat 向け kipfel.link の公式 API ドキュメント：無�
 
 hero:
   name: kipfel.link API ドキュメント
-  text: ビデオ解析および関連 API の説明
-  tagline: 無料で、たぶん高速な API とドキュメントの入口
+  text: VRChat メディア解析 API
+  tagline: VRChat 向けの無料動画・音楽・弾幕・歌詞・ワールド点歌 API
   actions:
     - theme: brand
+      text: ビデオ解析 API
+      link: /ja/video-parser/overview
+    - theme: alt
       text: ランディングページ
       link: https://www.kipfel.wiki/
-    - theme: alt
-      text: ビデオ解析 API
-      link: /ja/video-parser/api
 
 features:
-  - title: ビデオ解析 API
-    details: ビデオとオーディオ解析 API の仕様、呼び出し方法、基本レスポンス形式を提供します
-    link: /ja/video-parser/api
+  - title: API ドキュメント
+    details: v1 / v3 / v4、BC1 GPU ジャケット、スロットリレー、URL ビルダーをまとめて確認できます
+    link: /ja/video-parser/overview
   - title: ランディングページ
-    details: kipfel.wiki のランディングページへ移動して、サイト入口や関連ページを確認できます
+    details: kipfel.wiki の案内ページへ移動します
     link: https://www.kipfel.wiki/
 ---
+
+## オープンソース参考実装
+
+<GithubShowcase />
 
 ## 特別声明
 
